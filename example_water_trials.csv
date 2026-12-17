@@ -1,0 +1,13 @@
+setup,voltage_V,volume_mL,time_s
+example-A,3,5.0,30
+example-A,3,4.8,30
+example-A,3,10.4,60
+example-A,4,7.6,30
+example-A,4,7.4,30
+example-A,4,15.0,60
+example-B,3,4.2,30
+example-B,3,4.4,30
+example-B,3,8.6,60
+example-B,4,6.0,30
+example-B,4,6.1,30
+example-B,4,11.8,60
