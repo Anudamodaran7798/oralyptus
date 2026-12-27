@@ -4,11 +4,11 @@ Our Hofstra team investigated how to distribute liquid more evenly across a flex
 
 **Flow analysis example** · Python · Synthetic CSV
 
-[Project gallery](https://anu-kumarakurup-robotics.mortyyy.chatgpt.site/#project-oralyptus) · [Project brief (PDF)](https://anu-kumarakurup-robotics.mortyyy.chatgpt.site/files/oralyptus.pdf)
+[Project gallery](https://anukumarakurup.com/#project-oralyptus) · [Project brief (PDF)](https://anukumarakurup.com/files/oralyptus.pdf)
 
 <img src="preview.jpg" width="640" alt="Pump and circuit tests">
 
-I co-designed a controlled-flow tongue patch with a mechanical and bioengineering team at Hofstra. Our first prototype released too much liquid at once. We added a porous layer inside the patch to spread the flow across its outlets and compared pump flow at different motor voltages.
+I designed the peristaltic pump, wiring, power switch and motor speed control for our Hofstra team’s tongue patch. Our first prototype released too much liquid at once. We added a porous layer inside the patch to spread the flow across its outlets and compared pump flow at different motor voltages.
 
 The project received an [honorable mention in the 2025 NIH DEBUT Challenge](https://venturewell.org/debut-2025-winners/#:~:text=OraLyptus).
 
